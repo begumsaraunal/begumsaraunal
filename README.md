@@ -1,0 +1,46 @@
+# 👋 Hi, I'm Begüm Şara Ünal
+
+🚀 Junior Android Developer focused on building modern, user-friendly mobile applications.
+
+* 📱 Developing Android apps with **Kotlin & Firebase**
+* 🤖 Interested in **AI-powered applications**
+* 🔧 Experience with **REST APIs and backend systems**
+* 🎯 Currently looking for **Android Developer opportunities**
+
+---
+
+## 🧩 Featured Projects
+
+### 📚 Book Review Android App
+
+A social mobile app where users share book reviews, upload images, and interact with posts.
+
+👉 Kotlin | Firebase | MVVM
+
+---
+
+### 🤖 AI Resume Analyzer
+
+Analyzes CVs and provides ATS scoring and skill insights.
+
+👉 Python | FastAPI | ML
+
+---
+
+### 🎬 Movie Recommendation System
+
+Content-based recommendation engine using TF-IDF and cosine similarity.
+
+👉 Python | scikit-learn
+
+---
+
+## 🛠 Tech Stack
+
+Kotlin • Firebase • Python • REST APIs • SQL • Android Studio • Git
+
+---
+
+## 📫 Contact
+
+📧 [begumsaraunal@gmail.com](mailto:begumsaraunal@gmail.com)
