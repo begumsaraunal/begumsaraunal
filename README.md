@@ -13,7 +13,7 @@
 
 ## 🧩 Featured Projects
 
-### 📚 Book Review Android App
+### 📚 [Book Review Android App](https://github.com/begumsaraunal/android-book-review-app)
 
 A social mobile app where users share book reviews, upload images, and interact with posts.
 
@@ -21,7 +21,7 @@ A social mobile app where users share book reviews, upload images, and interact 
 
 ---
 
-### 🤖 AI Resume Analyzer
+### 🤖 [AI Resume Analyzer](https://github.com/begumsaraunal/AIResumeAnalyzer)
 
 Analyzes CVs and provides ATS scoring and skill insights.
 
@@ -29,7 +29,7 @@ Analyzes CVs and provides ATS scoring and skill insights.
 
 ---
 
-### 🎬 Movie Recommendation System
+### 🎬 [Movie Recommendation System](https://github.com/begumsaraunal/movieRecommendationSystem)
 
 Content-based recommendation engine using TF-IDF and cosine similarity.
 
@@ -41,6 +41,13 @@ Content-based recommendation engine using TF-IDF and cosine similarity.
 
 Kotlin • Firebase • Python • REST APIs • SQL • Android Studio • Git
 
+---
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=begumsara&show_icons=true)
 ---
 
 ## 📫 Contact
