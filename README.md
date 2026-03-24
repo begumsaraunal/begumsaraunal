@@ -1,3 +1,5 @@
+💡 I build real-world Android applications with Firebase integration and modern architecture.
+
 # 👋 Hi, I'm Begüm Şara Ünal
 
 🚀 Junior Android Developer focused on building modern, user-friendly mobile applications.
