@@ -1,55 +1,45 @@
-💡 I build real-world Android applications with Firebase integration and modern architecture.
+# Hi, I'm Begüm Şara Ünal 👋
 
-# 👋 Hi, I'm Begüm Şara Ünal
+Junior Android Developer building native apps in **Kotlin**. I care about clear app states, secure API integration and maintainable architecture.
 
-🚀 Junior Android Developer focused on building modern, user-friendly mobile applications.
-
-* 📱 Developing Android apps with **Kotlin & Firebase**
-* 🤖 Interested in **AI-powered applications**
-* 🔧 Experience with **REST APIs and backend systems**
-* 🎯 Currently looking for **Android Developer opportunities**
+- 📱 Kotlin · MVVM · Coroutines · Retrofit · Firebase
+- 🤖 Building AI-powered mobile features
+- 🌱 Currently learning **Jetpack Compose** and **Hilt**
+- 🎯 Open to **Junior Android Developer** roles in Istanbul, Ankara or remote
 
 ---
 
-## 🧩 Featured Projects
+## 📌 Featured Projects
 
-### 📚 [Book Review Android App](https://github.com/begumsaraunal/android-book-review-app)
+### 🌿 [Plant AI](https://github.com/begumsaraunal/PlantIdentifier)
+Android MVP that identifies plants from a camera or gallery photo using the PlantNet API. Includes onboarding, English/Turkish localization, full loading/error/retry states and a Node.js proxy that keeps the API key off the client.
 
-A social mobile app where users share book reviews, upload images, and interact with posts.
-
-👉 Kotlin | Firebase | MVVM
-
----
+`Kotlin` `MVVM` `Navigation` `Retrofit` `Coroutines` `Node.js`
 
 ### 🤖 [AI Resume Analyzer](https://github.com/begumsaraunal/AIResumeAnalyzer)
+Android app with a FastAPI backend that scores resumes against job descriptions using Sentence Transformers and gives ATS-style feedback.
 
-Analyzes CVs and provides ATS scoring and skill insights.
+`Kotlin` `Retrofit` `FastAPI` `Sentence Transformers` `pytest`
 
-👉 Python | FastAPI | ML
+### 📚 [Book Review App](https://github.com/begumsaraunal/android-book-review-app)
+Social Android app for sharing book reviews with cover uploads, likes and owner-only deletion.
 
----
-
-### 🎬 [Movie Recommendation System](https://github.com/begumsaraunal/movieRecommendationSystem)
-
-Content-based recommendation engine using TF-IDF and cosine similarity.
-
-👉 Python | scikit-learn
+`Kotlin` `Firebase Auth` `Firestore` `MVVM`
 
 ---
 
 ## 🛠 Tech Stack
 
-Kotlin • Firebase • Python • REST APIs • SQL • Android Studio • Git
-
----
+Kotlin • Android SDK • MVVM • Coroutines • Retrofit • Firebase • Flutter • FastAPI • Node.js • Git
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=begumsara&show_icons=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=begumsaraunal&show_icons=true)
+
 ---
 
 ## 📫 Contact
 
-📧 [begumsaraunal@gmail.com](mailto:begumsaraunal@gmail.com)
+[begumsaraunal@gmail.com](mailto:begumsaraunal@gmail.com) · [LinkedIn](https://www.linkedin.com/in/beg%C3%BCm-%C5%9Fara-%C3%BCnal-2764b7203)
